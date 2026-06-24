@@ -1,0 +1,241 @@
+/* ── Courses Page ── */
+.courses-page {
+  min-height: 100vh;
+  background: var(--bg, #f5f4fb);
+}
+
+.courses-section {
+  padding: 48px 0;
+}
+
+.courses-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* ── Top Bar ── */
+.courses-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.courses-heading {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text, #111827);
+  margin: 0;
+}
+
+.courses-search {
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border, #e5e7eb);
+  background: var(--surface, #ffffff);
+  color: var(--text, #111827);
+  font-size: 0.88rem;
+  width: 260px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.courses-search:focus { border-color: #7c3aed; }
+.courses-search::placeholder { color: var(--muted, #6b7280); }
+
+/* ── Filter Pills ── */
+.courses-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-pill {
+  padding: 5px 14px;
+  border-radius: 20px;
+  border: 1.5px solid var(--border, #e5e7eb);
+  background: var(--surface, #ffffff);
+  color: var(--muted, #6b7280);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.filter-pill:hover {
+  border-color: #7c3aed;
+  color: #7c3aed;
+}
+
+.filter-pill.active {
+  background: #7c3aed;
+  border-color: #7c3aed;
+  color: white;
+  font-weight: 600;
+}
+
+/* ── Layout ── */
+.courses-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 24px;
+  align-items: start;
+}
+
+/* ── Course Grid ── */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.courses-empty {
+  color: var(--muted, #6b7280);
+  font-size: 0.9rem;
+  grid-column: 1 / -1;
+  padding: 32px 0;
+  text-align: center;
+}
+
+/* ── Detail Panel ── */
+.course-detail-panel {
+  background: var(--surface, #ffffff);
+  border-radius: 16px;
+  border: 1px solid var(--border, #e5e7eb);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  position: sticky;
+  top: 88px;
+}
+
+.panel-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.panel-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.panel-category {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #7c3aed;
+}
+
+.panel-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text, #111827);
+  margin: 0;
+  line-height: 1.3;
+}
+
+.panel-meta {
+  font-size: 0.83rem;
+  color: var(--muted, #6b7280);
+  margin: 0;
+}
+
+.panel-stats {
+  display: flex;
+  gap: 16px;
+  font-size: 0.83rem;
+  color: var(--muted, #6b7280);
+}
+
+.panel-instructor {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.83rem;
+  color: var(--text, #111827);
+  font-weight: 500;
+}
+
+.panel-instructor .avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #7c3aed;
+  color: white;
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.panel-empty {
+  padding: 48px 20px;
+  text-align: center;
+  color: var(--muted, #6b7280);
+  font-size: 0.88rem;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .courses-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .course-detail-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .courses-section { padding: 28px 0; }
+  .courses-section .container { padding: 0 1rem; }
+  .courses-topbar { flex-direction: column; align-items: flex-start; }
+  .courses-search { width: 100%; }
+  .courses-heading { font-size: 1.2rem; }
+}
+
+/* ── Dark Mode ── */
+html.dark .courses-search {
+  background: var(--input-bg, #13121f);
+  border-color: var(--border, #2e2d45);
+  color: var(--text, #f3f4f6);
+}
+
+html.dark .filter-pill {
+  background: var(--surface, #1c1b2e);
+  border-color: var(--border, #2e2d45);
+  color: var(--muted, #9ca3af);
+}
+
+html.dark .filter-pill:hover {
+  border-color: #a78bfa;
+  color: #a78bfa;
+}
+
+html.dark .filter-pill.active {
+  background: #7c3aed;
+  border-color: #7c3aed;
+  color: white;
+}
+
+html.dark .course-detail-panel {
+  background: var(--surface, #1c1b2e);
+  border-color: var(--border, #2e2d45);
+}

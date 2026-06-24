@@ -1,0 +1,334 @@
+/* ══════════════════════════════════════
+   PRESS PAGE
+══════════════════════════════════════ */
+
+.press-page {
+  min-height: 100vh;
+  background: var(--bg, #ffffff);
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* ── Hero ── */
+.press-hero {
+  padding: 80px 0 64px;
+  background: linear-gradient(135deg, rgba(124,58,237,0.06) 0%, rgba(236,72,153,0.06) 100%);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.press-hero-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.press-eyebrow {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #7c3aed;
+  background: rgba(124,58,237,0.08);
+  border: 1px solid rgba(124,58,237,0.2);
+  padding: 5px 14px;
+  border-radius: 999px;
+  margin-bottom: 20px;
+}
+
+.press-hero h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--text, #111827);
+  line-height: 1.1;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+
+.press-hero p {
+  font-size: 1.05rem;
+  color: #6b7280;
+  max-width: 520px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* ── Shared Section Wrapper ── */
+.press-section {
+  padding: 80px 0;
+}
+
+.press-section.alt {
+  background: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.press-section-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ── Section Title ── */
+.press-section-title {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text, #111827);
+  margin: 0 0 8px;
+  letter-spacing: -0.01em;
+}
+
+.press-section-sub {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin: 0 0 40px;
+}
+
+/* ── Press Coverage Grid ── */
+.press-coverage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.press-card {
+  background: var(--surface, #ffffff);
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 28px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.press-card:hover {
+  box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+  transform: translateY(-3px);
+}
+
+.press-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.press-source {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #7c3aed;
+  background: rgba(124,58,237,0.08);
+  padding: 4px 12px;
+  border-radius: 6px;
+}
+
+.press-date {
+  font-size: 0.75rem;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.press-card h3 {
+  font-size: 0.97rem;
+  font-weight: 700;
+  color: var(--text, #111827);
+  line-height: 1.45;
+  margin: 0 0 10px;
+}
+
+.press-card p {
+  font-size: 0.85rem;
+  color: #6b7280;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ── Announcements ── */
+.press-announcements {
+  max-width: 780px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.announcement-card {
+  background: var(--surface, #ffffff);
+  border: 1px solid #e5e7eb;
+  border-left: 4px solid #7c3aed;
+  border-radius: 12px;
+  padding: 24px 28px;
+  transition: box-shadow 0.2s;
+}
+
+.announcement-card:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+}
+
+.announcement-date {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #7c3aed;
+  margin-bottom: 8px;
+}
+
+.announcement-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text, #111827);
+  margin: 0 0 8px;
+  line-height: 1.35;
+}
+
+.announcement-card p {
+  font-size: 0.87rem;
+  color: #6b7280;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ── Partners ── */
+.press-partners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.partner-card {
+  background: var(--surface, #ffffff);
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.partner-card:hover {
+  box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+  transform: translateY(-3px);
+}
+
+.partner-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text, #111827);
+  margin: 0;
+}
+
+/* ── Media Contact ── */
+.press-contact {
+  background: linear-gradient(135deg, #7c3aed 0%, #ec4899 100%);
+  padding: 72px 0;
+}
+
+.press-contact-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.press-contact h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: white;
+  margin: 0 0 12px;
+  letter-spacing: -0.01em;
+}
+
+.press-contact p {
+  font-size: 0.95rem;
+  color: rgba(255,255,255,0.85);
+  line-height: 1.7;
+  margin: 0;
+}
+
+.press-contact-details {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 16px;
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.contact-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.contact-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.6);
+}
+
+.contact-value {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: white;
+}
+
+.contact-divider {
+  border: none;
+  border-top: 1px solid rgba(255,255,255,0.15);
+  margin: 0;
+}
+
+/* ── Dark Mode ── */
+html.dark .press-hero {
+  border-bottom-color: #2e2d45;
+}
+
+html.dark .press-section.alt {
+  background: #13121f;
+  border-color: #2e2d45;
+}
+
+html.dark .press-card,
+html.dark .announcement-card,
+html.dark .partner-card {
+  background: #1c1b2e;
+  border-color: #2e2d45;
+}
+
+html.dark .press-card h3,
+html.dark .announcement-card h3,
+html.dark .partner-name,
+html.dark .press-section-title,
+html.dark .press-hero h1 {
+  color: #f3f4f6;
+}
+
+html.dark .press-card p,
+html.dark .announcement-card p,
+html.dark .press-section-sub,
+html.dark .press-hero p {
+  color: #9ca3af;
+}
+
+/* ── Responsive ── */
+@media (max-width: 860px) {
+  .press-contact-inner { grid-template-columns: 1fr; }
+  .press-hero h1 { font-size: 2.2rem; }
+}
+
+@media (max-width: 600px) {
+  .press-section { padding: 52px 0; }
+  .press-hero { padding: 52px 0 40px; }
+  .press-hero h1 { font-size: 1.8rem; }
+  .press-section-title { font-size: 1.3rem; }
+  .press-coverage-grid { grid-template-columns: 1fr; }
+  .press-partners-grid { grid-template-columns: repeat(2, 1fr); }
+}
